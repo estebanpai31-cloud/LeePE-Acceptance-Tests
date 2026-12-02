@@ -1,4 +1,4 @@
-Feature: HU008 - Eliminación de un archivo antes del análisis
+Feature: HU008 - Eliminación de un archivo antes del análisis 
   Como usuario que ha seleccionado un archivo incorrecto
   Quiero eliminarlo antes de iniciar el análisis
   Para evitar que sea procesado por equivocación
